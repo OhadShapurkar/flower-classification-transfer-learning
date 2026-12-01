@@ -1,0 +1,14 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+pandas
+matplotlib
+scipy
+Pillow
+tqdm
+# YOLOv5 (loaded via torch.hub) dependencies
+ultralytics
+opencv-python
+pyyaml
+requests
+seaborn

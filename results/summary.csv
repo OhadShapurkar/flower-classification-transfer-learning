@@ -1,0 +1,5 @@
+Model,Split,Final Test Accuracy,Final Test Loss
+VGG19,Split 1,0.724121,1.167851
+VGG19,Split 2,0.704102,1.236320
+YOLOv5,Split 1,0.770020,0.882153
+YOLOv5,Split 2,0.783203,0.838210
